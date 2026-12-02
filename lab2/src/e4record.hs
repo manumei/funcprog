@@ -1,0 +1,4 @@
+-- Math logic: 
+-- First element is a record breaker, append it keep track of it as curr_max record breaker
+-- Then check next element gainst curr_max, and curr_max = max(curr_max, curr_elem), keeping track of the biggest record breaker
+-- Until the list is empty
